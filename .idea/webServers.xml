@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="WebServers">
+    <option name="servers">
+      <webServer id="1553d102-a4a0-41c2-9ce4-e433acb25602" name="TS-Scientist">
+        <fileTransfer accessType="SFTP" host="210.40.16.205" port="32525" sshConfigId="5e199bd0-8dd9-443b-91e9-2993968162dd" sshConfig="cs_tcci_zhongchuanxiong@210.40.16.205:32525 password">
+          <advancedOptions>
+            <advancedOptions dataProtectionLevel="Private" passiveMode="true" shareSSLContext="true" />
+          </advancedOptions>
+        </fileTransfer>
+      </webServer>
+    </option>
+  </component>
+</project>
